@@ -71,7 +71,26 @@ def parse_listing(html: str, scraped_at: str) -> list[dict]:
     return reviews
 
 
-def scrape(pages: int, delay: float = 0.5) -> list[dict]:
+def parse_detail(html: str) -> str:
+    """Retourne la description du livre (texte de l'avis), ou une chaîne vide."""
+    soup = BeautifulSoup(html, "html.parser")
+    desc = soup.select_one("#product_description ~ p")
+    return desc.get_text(" ", strip=True) if desc else ""
+
+
+def fetch_description(session: requests.Session, url: str) -> str:
+    for attempt in range(3):
+        try:
+            resp = session.get(url, timeout=15)
+            resp.raise_for_status()
+            return parse_detail(resp.text)
+        except requests.RequestException as exc:
+            log.warning("Détail %s, essai %d/3 : %s", url, attempt + 1, exc)
+            time.sleep(1 + attempt)
+    return ""
+
+
+def scrape(pages: int, delay: float = 0.3) -> list[dict]:
     scraped_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     session = requests.Session()
     session.headers.update(HEADERS)
@@ -84,6 +103,11 @@ def scrape(pages: int, delay: float = 0.5) -> list[dict]:
             break
         resp.raise_for_status()
         found = parse_listing(resp.text, scraped_at)
+        for review in found:
+            description = fetch_description(session, review["url"])
+            if description:
+                review["text"] = description
+            time.sleep(delay)
         log.info("Page %d : %d avis", page, len(found))
         reviews.extend(found)
         time.sleep(delay)

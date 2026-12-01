@@ -30,7 +30,7 @@ M5 EC2, déploiement, documentation et diagrammes (**non attribué**).
 |-------------------------|----------------------------------------|
 | Nom du bucket S3        | `À DÉFINIR` (ex. `esgi-aws-reviews-<groupe>`) |
 | Région AWS              | `À DÉFINIR` (ex. `eu-west-3`)          |
-| Source scrapée          | `À DÉFINIR` (défaut actuel : books.toscrape.com) |
+| Source scrapée          | `À DÉFINIR` (défaut actuel : books.toscrape.com ; `text` = description du livre, `rating` = note de 1 à 5) |
 | Runtime Lambda          | Python 3.12, bibliothèques standard + boto3 (pas de pandas) |
 
 La source choisie influence le nettoyage : si elle fournit de vrais commentaires,
@@ -78,7 +78,7 @@ Nom de fichier : `reviews_<YYYYmmddTHHMMSS>.json`. Exemple :
     "product": "A Light in the Attic",
     "rating": 3,
     "title": "A Light in the Attic",
-    "text": "Prix 51.77 - In stock",
+    "text": "It's hard to imagine a world without A Light in the Attic. ...",
     "date": "2026-12-01",
     "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
     "scraped_at": "2026-12-01T20:48:36+00:00"
