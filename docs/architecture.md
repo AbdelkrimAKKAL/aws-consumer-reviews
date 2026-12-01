@@ -20,8 +20,9 @@ Dashboard Streamlit (EC2) ◄── s3://<bucket>/processed/* ◄─────
 | IAM        | Droits d'EC2 et de Lambda (moindre privilège)                        | Membre 2    |
 | CloudWatch | Journaux de traitement par fichier                                   | Membre 2 + 3 |
 
-Répartition : M1 scraping/dépôt S3 (Daouda), M2 IAM + CloudWatch (Abdelkrim),
-M3 Lambda, M4 dashboard Streamlit (Koceila), M5 EC2, déploiement, documentation et diagrammes.
+Répartition (d'après le salon Discord du groupe) : M1 scraping/dépôt S3 (Daouda),
+M2 IAM + CloudWatch (Abdelkrim), M3 Lambda (Koconut), M4 dashboard Streamlit (KC),
+M5 EC2, déploiement, documentation et diagrammes (**non attribué**).
 
 ## 2. Décisions communes à prendre (à remplir)
 
