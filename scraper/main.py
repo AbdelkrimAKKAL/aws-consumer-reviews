@@ -75,7 +75,7 @@ def parse_detail(html: str) -> str:
     """Retourne la description du livre (texte de l'avis), ou une chaîne vide."""
     soup = BeautifulSoup(html, "html.parser")
     desc = soup.select_one("#product_description ~ p")
-    return desc.get_text(" ", strip=True) if desc else ""
+    return " ".join(desc.get_text().split()) if desc else ""
 
 
 def fetch_description(session: requests.Session, url: str) -> str:
