@@ -22,3 +22,12 @@ Shun
 Koceila
 Daouda
 Maxime
+
+## Configuration AWS et documentation
+
+- Bucket : `consumer-reviews-s3`, avec les préfixes `raw/` et `processed/`.
+- Région retenue : Europe (Stockholm), `eu-north-1`.
+- [Politiques IAM, rôles EC2 et Lambda et étapes de configuration](infrastructure/iam/README.md).
+- [Consultation CloudWatch et démonstration de déduplication](docs/cloudwatch.md).
+
+
