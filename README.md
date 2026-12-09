@@ -23,18 +23,12 @@ Koceila
 Daouda
 Maxime
 
-## Conventions de commit
+## Configuration AWS et documentation
 
-Les messages suivent le format `type: description` avec une description en
-français, courte et à l'impératif ou à l'infinitif.
+- Bucket : `consumer-reviews-s3`, avec les préfixes `raw/` et `processed/`.
+- Région retenue : Europe (Stockholm), `eu-north-1`.
+- [Politiques IAM, rôles EC2 et Lambda et étapes de configuration](infrastructure/iam/README.md).
+- [Consultation CloudWatch et démonstration de déduplication](docs/cloudwatch.md).
+- [Se connecter à la machine EC2 depuis le navigateur AWS](docs/connexion-ec2.md).
 
-- `feat` : ajout d'une fonctionnalité.
-- `fix` : correction d'un bug.
-- `docs` : modification de la documentation.
-- `refactor` : modification du code sans changement de fonctionnalité.
-- `test` : ajout ou modification de tests.
-- `chore` : maintenance ou configuration du projet.
-- `ci` : modification de l'intégration continue.
-- `style` : modification de la mise en forme sans changement de logique.
 
-Exemple : `feat: ajouter la collecte des avis`.
