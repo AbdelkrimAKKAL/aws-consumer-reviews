@@ -29,5 +29,6 @@ Maxime
 - Région retenue : Europe (Stockholm), `eu-north-1`.
 - [Politiques IAM, rôles EC2 et Lambda et étapes de configuration](infrastructure/iam/README.md).
 - [Consultation CloudWatch et démonstration de déduplication](docs/cloudwatch.md).
+- [Se connecter à la machine EC2 depuis le navigateur AWS](docs/connexion-ec2.md).
 
 
