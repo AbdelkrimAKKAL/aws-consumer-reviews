@@ -1,0 +1,3 @@
+# Aucune dépendance à installer sur AWS : boto3 est fourni par le runtime Lambda Python 3.12.
+# En local (tests) : pip install boto3
+boto3>=1.34
