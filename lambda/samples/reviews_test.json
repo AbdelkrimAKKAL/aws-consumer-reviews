@@ -1,0 +1,35 @@
+[
+  {
+    "review_id": "test000000000001",
+    "source": "books.toscrape.com",
+    "product": "A Light in the Attic",
+    "rating": 3,
+    "title": "A Light in the Attic",
+    "text": "It's hard to imagine a world without A Light in the Attic.",
+    "date": "2026-12-10",
+    "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "scraped_at": "2026-12-10T15:00:00+00:00"
+  },
+  {
+    "review_id": "test000000000002",
+    "source": "books.toscrape.com",
+    "product": "Tipping the Velvet",
+    "rating": 1,
+    "title": "Tipping the Velvet",
+    "text": "Erotic and absorbing...",
+    "date": "2026-12-10",
+    "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+    "scraped_at": "2026-12-10T15:00:00+00:00"
+  },
+  {
+    "review_id": "test000000000003",
+    "source": "books.toscrape.com",
+    "product": "Soumission",
+    "rating": 5,
+    "title": "Soumission",
+    "text": "Dans une France assez proche de la nôtre...",
+    "date": "2026-12-10",
+    "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+    "scraped_at": "2026-12-10T15:00:00+00:00"
+  }
+]

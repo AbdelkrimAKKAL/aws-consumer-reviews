@@ -1,0 +1,10 @@
+{
+  "Records": [
+    {
+      "s3": {
+        "bucket": { "name": "consumer-reviews-s3" },
+        "object": { "key": "raw/reviews_test.json" }
+      }
+    }
+  ]
+}
