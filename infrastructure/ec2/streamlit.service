@@ -1,0 +1,15 @@
+[Unit]
+Description=Dashboard Streamlit - aws-consumer-reviews
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ec2-user
+WorkingDirectory=/home/ec2-user/aws-consumer-reviews/dashboard
+EnvironmentFile=/home/ec2-user/aws-consumer-reviews/.env
+ExecStart=/home/ec2-user/aws-consumer-reviews/.venv/bin/streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.headless true
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
