@@ -1,0 +1,14 @@
+{
+  "total_unique_reviews": 12,
+  "average_rating": 3.73,
+  "rating_distribution": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "5": 4
+  },
+  "reviews_without_rating": 1,
+  "last_processed_file": "raw/exemple.json",
+  "last_updated": "2026-12-10T15:00:05+00:00"
+}
